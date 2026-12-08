@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fidoresto.app",
+      "sha256_cert_fingerprints": ["39:AA:2B:EA:FF:72:79:EC:95:37:CA:68:31:5A:4F:31:3A:16:7C:3E:27:F2:65:37:B7:1C:D6:AF:15:62:D8:01"]
+    }
+  }
+]

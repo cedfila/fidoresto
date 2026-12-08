@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "PVD94ZNTWJ.com.fidoresto.app"
+        ],
+        "components": [
+          {
+            "/": "/rejoindre*"
+          },
+          {
+            "/": "/en/rejoindre*"
+          }
+        ]
+      }
+    ]
+  }
+}
