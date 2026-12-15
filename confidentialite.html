@@ -27,7 +27,7 @@
 <body><header><a href="index.html">FidOresto</a><nav class="langsw" aria-label="Langue"><a href="confidentialite.html" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="en/confidentialite.html" hreflang="en" lang="en">EN</a></nav></header>
 <main>
 <h1>Politique de confidentialité</h1>
-<p class="muted">Dernière mise à jour : 1er novembre 2026</p>
+<p class="muted">Dernière mise à jour : 16 décembre 2026</p>
 
 <p>FidOresto est une application de fidélité multi-commerces. Cette page explique quelles données nous collectons, pourquoi, avec qui elles sont partagées et comment les supprimer. Nous ne vendons aucune donnée et n'affichons aucune publicité.</p>
 
@@ -39,6 +39,7 @@ Contact : <a href="mailto:fidorestocontact@gmail.com">fidorestocontact@gmail.com
 <table>
 <tr><th>Données</th><th>Pourquoi</th></tr>
 <tr><td>Adresse e-mail, mot de passe (chiffré), nom et pseudo, type de compte (client ou commerçant)</td><td>Créer et sécuriser ton compte, te connecter, récupérer ton mot de passe</td></tr>
+<tr><td>Ardoise (formule Max) : achats notés par un commerce et payés plus tard (montant, date prévue, note, messages, historique), ton numéro de téléphone vérifié par code SMS et ton prénom</td><td>Te permettre de confirmer ou contester un achat, de suivre ce que tu dois et de recevoir un rappel. Ton prénom et ton numéro ne sont montrés qu'au commerce concerné, et seulement après ton accord explicite. Aucune liste n'est partagée entre commerces</td></tr>
 <tr><td>Numéro de téléphone et adresse de livraison (facultatifs)</td><td>Transmis au commerce uniquement quand tu passes une commande, ou si tu acceptes de partager tes coordonnées avec les commerces dont tu es client</td></tr>
 <tr><td>Points de fidélité, historique des passages et récompenses</td><td>Faire fonctionner les cartes de fidélité</td></tr>
 <tr><td>Commandes (contenu, heure de retrait, commentaire)</td><td>Transmettre ta commande au commerce et en suivre l'état</td></tr>
@@ -55,11 +56,13 @@ Contact : <a href="mailto:fidorestocontact@gmail.com">fidorestocontact@gmail.com
 
 <h2>Appareil photo et photos</h2>
 <p>L'appareil photo sert à scanner les QR codes de fidélité (commerçants) et, si tu le souhaites, à photographier un menu ou choisir un logo. Seules les images que tu choisis d'envoyer sont transmises.</p>
+<p><strong>Menu depuis une photo (commerçants).</strong> Quand tu utilises « Créer mon menu depuis une photo », la photo est envoyée à un service d'intelligence artificielle (Google Gemini, ou Anthropic Claude en secours) uniquement pour lire les plats et les prix. FidOresto ne conserve pas cette photo : seule la liste des plats que tu vérifies et enregistres est gardée. Nous gardons un journal technique (date, durée, coût, résultat) sans la photo.</p>
 
 <h2>Prestataires</h2>
 <ul>
 <li><strong>Supabase</strong> : hébergement de la base de données, des comptes et des images.</li>
-<li><strong>Brevo</strong> : envoi des e-mails (confirmation, mot de passe oublié, notifications internes).</li>
+<li><strong>Brevo</strong> : envoi des e-mails (confirmation, mot de passe oublié, notifications internes) et des SMS de vérification du numéro (Ardoise).</li>
+<li><strong>Google (Gemini)</strong> et <strong>Anthropic (Claude)</strong> : lecture d'une photo de menu par intelligence artificielle, à la demande du commerçant.</li>
 <li><strong>Google Maps</strong> et <strong>OpenStreetMap</strong> : affichage de la carte et recherche de l'adresse d'un établissement.</li>
 <li><strong>Expo</strong> et <strong>Google Firebase Cloud Messaging</strong> : envoi des notifications sur le téléphone.</li>
 <li><strong>Google Play</strong> et l'<strong>App Store d'Apple</strong> : distribution de l'application et paiement des abonnements des commerçants.</li>
@@ -70,6 +73,7 @@ Contact : <a href="mailto:fidorestocontact@gmail.com">fidorestocontact@gmail.com
 
 <h2>Durée de conservation</h2>
 <p>Tes données sont conservées tant que ton compte existe. Quand tu supprimes ton compte, tes données personnelles sont effacées. Les avis que tu as envoyés sont conservés sans lien avec ton identité.</p>
+<p><strong>Ardoise.</strong> Le commerce garde l'accès à ton prénom et à ton numéro jusqu'à 1 an après le dernier achat soldé avec lui. L'historique des achats est effacé 2 ans après. Si tu supprimes ton compte, les achats que tu n'avais pas encore confirmés sont effacés ; ceux que tu avais confirmés restent chez le commerce (prénom et numéro donnés à la confirmation), pour les mêmes durées.</p>
 <p><strong>Comptes inactifs.</strong> Un compte client ou commerçant sans aucune utilisation pendant <strong>2 ans</strong> est supprimé avec ses données. Tu es prévenu par e-mail à deux reprises avant : il suffit d'ouvrir l'application pour garder ton compte.</p>
 <p>Commerçants en formule Gratuite : sans aucune connexion ni passage client validé pendant 3 mois, l'établissement est masqué de la carte (prévenu par e-mail une semaine avant). Il réapparaît dès la reconnexion.</p>
 <p>Abonnement : voir les <a href="conditions-abonnement.html">conditions de l'abonnement</a>.</p>

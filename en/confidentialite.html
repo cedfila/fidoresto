@@ -27,7 +27,7 @@
 <body><header><a href="index.html">FidOresto</a><nav class="langsw" aria-label="Language"><a href="../confidentialite.html" hreflang="fr" lang="fr">FR</a><a href="confidentialite.html" hreflang="en" lang="en" aria-current="page">EN</a></nav></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated: 1 November 2026</p>
+<p class="muted">Last updated: 16 December 2026</p>
 <p class="muted">This English version is provided for convenience. If there is any difference, the <a href="../confidentialite.html">French version</a> prevails.</p>
 
 <p>FidOresto is a loyalty app for many local shops. This page explains what data we collect, why, who it is shared with and how to delete it. We never sell any data and we show no advertising.</p>
@@ -40,6 +40,7 @@ Contact: <a href="mailto:fidorestocontact@gmail.com">fidorestocontact@gmail.com<
 <table>
 <tr><th>Data</th><th>Why</th></tr>
 <tr><td>Email address, password (encrypted), name and nickname, account type (customer or business)</td><td>To create and secure your account, sign you in and recover your password</td></tr>
+<tr><td>Tab (Max plan): purchases recorded by a shop and paid later (amount, due date, note, messages, history), your phone number verified by SMS code and your first name</td><td>To let you confirm or dispute a purchase, keep track of what you owe and receive a reminder. Your first name and number are only shown to the shop concerned, and only after your explicit consent. No list is shared between shops</td></tr>
 <tr><td>Phone number and delivery address (optional)</td><td>Sent to the shop only when you place an order, or if you agree to share your contact details with the shops where you are a customer</td></tr>
 <tr><td>Loyalty points, visit history and rewards</td><td>To run the loyalty cards</td></tr>
 <tr><td>Orders (items, pickup time, comment)</td><td>To send your order to the shop and track its status</td></tr>
@@ -56,11 +57,13 @@ Contact: <a href="mailto:fidorestocontact@gmail.com">fidorestocontact@gmail.com<
 
 <h2>Camera and photos</h2>
 <p>The camera is used to scan loyalty QR codes (businesses) and, if you wish, to photograph a menu or choose a logo. Only the images you choose to send are uploaded.</p>
+<p><strong>Menu from a photo (businesses).</strong> When you use "Create my menu from a photo", the photo is sent to an artificial intelligence service (Google Gemini, or Anthropic Claude as a backup) only to read the dishes and prices. FidOresto does not keep this photo: only the list of dishes you check and save is kept. We keep a technical log (date, duration, cost, result) without the photo.</p>
 
 <h2>Service providers</h2>
 <ul>
 <li><strong>Supabase</strong>: hosting of the database, accounts and images.</li>
-<li><strong>Brevo</strong>: sending emails (confirmation, forgotten password, internal notifications).</li>
+<li><strong>Brevo</strong>: sending emails (confirmation, forgotten password, internal notifications) and SMS messages to verify phone numbers (Tab).</li>
+<li><strong>Google (Gemini)</strong> and <strong>Anthropic (Claude)</strong>: reading a menu photo with artificial intelligence, at the business's request.</li>
 <li><strong>Google Maps</strong> and <strong>OpenStreetMap</strong>: displaying the map and looking up a business's address.</li>
 <li><strong>Expo</strong> and <strong>Google Firebase Cloud Messaging</strong>: sending notifications to phones.</li>
 <li><strong>Google Play</strong> and <strong>Apple's App Store</strong>: distributing the app and handling business subscription payments.</li>
@@ -71,6 +74,7 @@ Contact: <a href="mailto:fidorestocontact@gmail.com">fidorestocontact@gmail.com<
 
 <h2>How long we keep data</h2>
 <p>Your data is kept for as long as your account exists. When you delete your account, your personal data is erased. Feedback you have sent is kept without any link to your identity.</p>
+<p><strong>Tab.</strong> The shop keeps access to your first name and number for up to 1 year after the last purchase settled with it. The purchase history is erased 2 years later. If you delete your account, purchases you had not yet confirmed are erased; those you had confirmed remain with the shop (first name and number given at confirmation), for the same periods.</p>
 <p><strong>Inactive accounts.</strong> A customer or business account that has not been used at all for <strong>2 years</strong> is deleted along with its data. You are warned twice by email beforehand: just open the app to keep your account.</p>
 <p>Businesses on the Free plan: with no sign-in and no validated customer visit for 3 months, the business is hidden from the map (warning by email one week before). It reappears as soon as you sign in again.</p>
 <p>Subscription: see the <a href="conditions-abonnement.html">subscription terms</a>.</p>
