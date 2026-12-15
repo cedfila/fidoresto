@@ -12,8 +12,26 @@
 <url><loc>https://fidoresto.fr/en/suppression-compte.html</loc><lastmod>2026-12-02</lastmod><priority>0.2</priority><xhtml:link rel="alternate" hreflang="fr" href="https://fidoresto.fr/suppression-compte.html"/><xhtml:link rel="alternate" hreflang="en" href="https://fidoresto.fr/en/suppression-compte.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://fidoresto.fr/suppression-compte.html"/></url>
   <url>
     <loc>https://fidoresto.fr/commercants.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://fidoresto.fr/en/commercants.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fidoresto.fr/carte-commerces.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fidoresto.fr/en/carte-commerces.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

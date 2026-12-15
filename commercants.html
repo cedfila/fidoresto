@@ -6,6 +6,9 @@
 <title>Carte de fidélité gratuite pour votre restaurant – FidOresto</title>
 <meta name="description" content="Remplacez la carte tampon papier : vos clients cumulent leurs points sur leur téléphone, vous scannez en caisse. Formule de base gratuite, sans engagement. Android et iPhone.">
 <link rel="canonical" href="https://fidoresto.fr/commercants.html">
+<link rel="alternate" hreflang="fr" href="https://fidoresto.fr/commercants.html">
+<link rel="alternate" hreflang="en" href="https://fidoresto.fr/en/commercants.html">
+<link rel="alternate" hreflang="x-default" href="https://fidoresto.fr/commercants.html">
 <meta property="og:title" content="Carte de fidélité gratuite pour votre restaurant – FidOresto">
 <meta property="og:description" content="Fini les cartes tampon papier. Gratuit, sans engagement, prêt en 10 minutes.">
 <meta property="og:image" content="https://fidoresto.fr/og-image.jpg">
@@ -103,6 +106,11 @@ details p{margin:10px 0 0;color:var(--muted)}
 .final .tel{display:block;margin-top:20px;font-weight:800;color:#fff;text-decoration:none;font-size:18px}
 footer{padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
 footer a{color:var(--muted)}
+.hdr{display:flex;align-items:center;gap:10px}
+.langsw{display:inline-flex;border:1.5px solid var(--border);border-radius:99px;overflow:hidden;flex-shrink:0}
+.langsw a{font-size:13px;font-weight:800;color:var(--ink);text-decoration:none;padding:7px 11px;line-height:1}
+.langsw a[aria-current]{background:var(--ink);color:#fff}
+@media(max-width:520px){.call{font-size:0;gap:0;padding:9px 11px}.brand small{white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -119,7 +127,8 @@ footer a{color:var(--muted)}
       <img class="t" src="img/toque.webp" alt="">
       <div><img class="w" src="img/fidoresto.webp" alt="FidOresto"><small>Choix malin.</small></div>
     </a>
-    <a class="call" href="mailto:contact@fidoresto.fr" data-umami-event="lp-mail-haut"><svg class="ic"><use href="#i-mail"/></svg>Nous écrire</a>
+    <div class="hdr"><nav class="langsw" aria-label="Langue"><a href="commercants.html" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="en/commercants.html" hreflang="en" lang="en">EN</a></nav>
+    <a class="call" href="mailto:contact@fidoresto.fr" data-umami-event="lp-mail-haut"><svg class="ic"><use href="#i-mail"/></svg>Nous écrire</a></div>
   </div>
 </header>
 
@@ -164,6 +173,26 @@ footer a{color:var(--muted)}
         <div class="step"><h3>Choisissez votre récompense</h3><p>Par exemple : 1 point par passage, 10 points = 1 menu offert. Ça se règle en une minute.</p></div>
         <div class="step"><h3>Posez l'affiche QR</h3><p>Imprimez-la depuis l'appli et posez-la près de la caisse. Vos clients scannent, et vous les scannez à chaque passage.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+<style>.mapb{display:grid;gap:26px;align-items:center;background:#fff;border:1px solid #DDE7D8;border-radius:28px;padding:clamp(20px,4vw,40px)}@media(min-width:860px){.mapb{grid-template-columns:1fr 1fr}}.mapb .mk{display:inline-block;background:#FDE9DD;color:#A93E14;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 13px;border-radius:999px}.mapb h2{font-size:clamp(26px,3.6vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:900;margin:14px 0 14px;text-wrap:balance}.mapb h2 em{font-style:italic;color:#2F7D14}.mapb ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px;color:#16201A;font-weight:600}.mapb li{display:flex;gap:9px;align-items:flex-start}.mapb li svg{color:#2F7D14;flex:none;margin-top:3px}.mapb .go{display:inline-flex;align-items:center;gap:9px;background:#16201A;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 22px;min-height:48px}.mapb .go:hover{background:#2F7D14}.mapb .ill{position:relative;height:clamp(220px,32vw,300px);border-radius:22px;overflow:hidden;background:#E3F1D9}.mapb .rd{position:absolute;background:#fff;opacity:.85}.mapb .p{position:absolute;width:42px;height:42px;border-radius:12px;background:#fff;border:2.5px solid #2F7D14;display:grid;place-items:center;font-size:20px;box-shadow:0 2px 6px rgba(0,0,0,.18)}.mapb .me{width:66px;height:66px;border-radius:16px;border:3.5px solid #C54A1B;box-shadow:0 0 0 10px rgba(197,74,27,.18),0 4px 10px rgba(0,0,0,.2);overflow:hidden;padding:8px}.mapb .me img{width:100%;height:100%;object-fit:contain}.mapb .ill.live .rd,.mapb .ill.live .p,.mapb .ill.live .tg{display:none}.mapb .tg{position:absolute;background:#fff;border:1px solid #DDE7D8;border-radius:10px;padding:5px 10px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.08)}</style>
+<div class="mapb">
+  <div>
+    <span class="mk">Visibilité</span>
+    <h2>Vos clients vous trouvent <em>sur la carte</em>, avec votre logo.</h2>
+    <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Votre commerce apparaît dans « Autour de moi », dans l’appli</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Votre logo, vos horaires, votre menu du jour</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Inclus dans la formule de base, gratuite</li></ul>
+    <a class="go" href="carte-commerces.html" data-umami-event="clic-voir-carte-commercants">Voir la carte <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="ill" data-minimap="fr" role="img" aria-label="Illustration : votre logo mis en avant sur la carte FidOresto, parmi les autres commerces">
+    <div class="rd" style="left:0;right:0;top:46%;height:12px"></div><div class="rd" style="top:0;bottom:0;left:64%;width:11px"></div><div class="rd" style="top:0;bottom:0;left:18%;width:8px;opacity:.6"></div>
+    <div class="p" style="left:6%;top:9%">🥖</div><div class="p" style="left:76%;top:11%">☕</div><div class="p" style="left:9%;top:68%">🚚</div><div class="p" style="left:75%;top:66%">🍕</div>
+    <div class="p me" style="left:calc(42% - 33px);top:calc(46% - 27px)"><img src="/img/toque.webp" width="50" height="32" alt="" loading="lazy"></div>
+    <div class="tg" style="left:calc(42% - 70px);top:calc(46% + 50px)">Votre commerce · Ouvert</div>
+  </div>
+</div>
     </div>
   </section>
 
@@ -225,5 +254,7 @@ footer a{color:var(--muted)}
 </main>
 
 <footer class="wrap">FidOresto – Choix malin. · <a href="/">Découvrir FidOresto</a> · <a href="confidentialite.html">Confidentialité</a></footer>
+<script>document.querySelectorAll('.langsw a').forEach(function(a){a.addEventListener('click',function(){var b=a.getAttribute('href').split(/[?#]/)[0];a.href=b+location.search+location.hash;});});</script>
+<script defer src="/js/carte-fido.js"></script>
 </body>
 </html>
